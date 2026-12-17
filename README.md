@@ -19,7 +19,7 @@
 <a name="work"></a>
 <img src="assets/06-work.svg" width="100%" alt="Featured analyses: e-commerce profit, customer LTV and churn, credit risk and budget">
 
-[**E-commerce profit**](https://github.com/philipassadaziz-2002/fuzzy-factory-analytics) · [**Customer LTV & churn**](https://github.com/philipassadaziz-2002/sql_sales_analysis) · **Credit risk & budget** <!-- TODO: add repo link --> · [All repositories](https://github.com/philipassadaziz-2002?tab=repositories)
+[**E-commerce profit**](https://github.com/philipassadaziz-2002/fuzzy-factory-analytics) · [**Customer LTV & churn**](https://github.com/philipassadaziz-2002/sql_sales_analysis) · [**Credit risk & budget**](https://github.com/philipassadaziz-2002/Financial-Analysis-Dashboard-Customers-Cost-Centers-Excel-) · [All repositories](https://github.com/philipassadaziz-2002?tab=repositories)
 
 <a name="numbers"></a>
 <img src="assets/07-numbers.svg" width="100%" alt="The numbers: $57 per order with a second item vs $32 without; 90.5% of customers churned; R² 0.97 for my order forecast">
@@ -40,4 +40,4 @@ SQL (PostgreSQL) · Power BI (DAX) · Excel (Power Query, Power Pivot) · Python
 
 - [E-commerce Profitability & Marketing](https://github.com/philipassadaziz-2002/fuzzy-factory-analytics): 69.5% of profit from one paid channel; second-item orders earn $57 vs. $32.
 - [Customer LTV, Cohort & Churn](https://github.com/philipassadaziz-2002/sql_sales_analysis): top 25% of 49K+ customers drive 64% of revenue; 90.5% churned.
-- Credit Risk & Budget Variance: 75% of credit exposure in Retail and SME.
+- [Credit Risk & Budget Variance](https://github.com/philipassadaziz-2002/Financial-Analysis-Dashboard-Customers-Cost-Centers-Excel-): 75% of credit exposure in Retail and SME.
